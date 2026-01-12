@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  
+  <!-- Homepage - Highest Priority -->
+  <url>
+    <loc>https://abclines.com/</loc>
+    <lastmod>2025-01-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  
+  <!-- Careers Page - High Priority (Main Conversion Page) -->
+  <url>
+    <loc>https://abclines.com/careers</loc>
+    <lastmod>2025-01-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  
+  <!-- About Page -->
+  <url>
+    <loc>https://abclines.com/about</loc>
+    <lastmod>2025-01-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <!-- Services Page -->
+  <url>
+    <loc>https://abclines.com/services</loc>
+    <lastmod>2025-01-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <!-- Blog/Resource Articles - Important for SEO -->
+  <url>
+    <loc>https://abclines.com/resources/otr-drivers-supply-chain</loc>
+    <lastmod>2024-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://abclines.com/images/otr-trucking-hero.jpg</image:loc>
+      <image:title>OTR CDL-A Drivers in America's Supply Chain</image:title>
+      <image:caption>ABC Lines fleet delivering freight across America</image:caption>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://abclines.com/resources/flatbed-trucking-guide</loc>
+    <lastmod>2024-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://abclines.com/images/flatbed-trucking.jpg</image:loc>
+      <image:title>Flatbed Trucking Equipment and Best Practices</image:title>
+      <image:caption>Professional flatbed load securement techniques</image:caption>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://abclines.com/resources/maximizing-earnings</loc>
+    <lastmod>2024-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://abclines.com/images/truck-driver-earnings.jpg</image:loc>
+      <image:title>Maximizing OTR Truck Driver Earnings</image:title>
+      <image:caption>Strategies for increasing truck driver income</image:caption>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://abclines.com/resources/fleet-safety-standards</loc>
+    <lastmod>2024-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://abclines.com/images/fleet-safety.jpg</image:loc>
+      <image:title>Fleet Safety Standards for CDL Drivers</image:title>
+      <image:caption>ABC Lines fleet safety and inspection procedures</image:caption>
+    </image:image>
+  </url>
+  
+</urlset>
